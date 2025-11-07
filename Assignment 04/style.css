@@ -1,0 +1,362 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* outline: 2px solid red; */
+  
+}
+
+.navbar{
+    background-color: rgb(251, 238, 251);
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+     
+}
+.logo{
+    margin: 40px;
+    font-size: 24px; 
+}
+.navtext a{
+    margin: 0px 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbtn{
+    margin-right: 40px;
+
+}
+.btn1{
+    background-color: rgb(251, 238, 251);
+    border: 2px solid pink;
+    padding: 5px 15px;
+    border-radius: 4px;
+    margin-right: 5px;
+    
+    
+    
+
+}
+.btn2{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    border: none;
+    padding: 7px 15px;
+    border-radius: 4px;
+    color: white;
+
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+
+}
+.text {
+    width: 50%;
+    padding: 10px 50px;
+    /* margin-top: 40px; */
+    
+}
+.text h1{
+    font-size: 70px;
+    padding-bottom: 10px;
+}
+.text button{
+    padding: 8px 20px;
+    margin-top: 10px;
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    border: none;
+    border-radius: 3px;
+    color: white;
+
+}
+.text p{
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 20px;
+    line-height: 1.7;
+    
+}
+.text a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-left: 15px;
+}
+.image img{
+    margin-top: 50px ;
+    height: 480px;
+    margin-right: 50px;
+}
+.header1{
+    height: 60px;
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    
+}
+.header1 h2{
+    color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+
+.courses{
+    text-align:  center;
+}
+.courses-text{
+    margin-top: 50px;
+}
+.courses-search{
+    margin-top: 10px;
+    width: 100%;
+}
+.courses-input{
+    width: 20%;
+    padding: 5px;
+}
+.courses-btn{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    padding: 6px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+.courses-body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    /* padding-left: 150px; */
+    margin-left: 100px;
+    margin-bottom: 100px;
+    height: 650px;
+    
+}
+
+.courses-box-text{
+    margin-right: 300px;
+    padding-left: 20px;
+    padding-top: 150px;
+    font-size: 20px;
+    width: 500px;
+
+}
+
+.box1 {
+    display: flex;
+    align-items: center;
+    /* outline: solid red 2px; */
+    margin-top: 20px;
+    padding-right: 50px;
+}
+
+.text1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.courses-box-text-2{
+    margin-bottom: 60px;
+   
+}
+
+.monu{
+    margin-top: 30px;
+}
+.image img{
+    margin-top: 20px;
+}
+.cart{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    height: 650px;
+}
+
+.cart-text{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding-top: 50px;
+    font-size: 25px;
+}
+.cart-text-2{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+/* .card-container{
+    background-color: rgb(255, 255, 255);
+    height: 250px;
+    width: 220px;
+    display: flex;
+    
+} */
+.cart-btn{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    border: none;
+    color: white;
+    margin-left: 10px;
+    padding: 2.5px;
+    font-size: 8px;
+    border-radius: 2px;
+}
+
+.cart-btn-2{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    border: none;
+    color: white;
+    margin-left: 120px;
+    padding: 2.5px;
+    font-size: 8px;
+    border-radius: 2px;
+
+}
+
+.cart-container{
+    display: flex;
+    gap: 20px;
+   height: 320px;
+   padding-top: 50px;
+   /* justify-content: space-evenly;   */
+   gap: 100px;
+   justify-content: center;
+}
+.cart-container-box{
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    border-radius: 5px;
+    
+}
+.cart-container img{
+    width: 230px;
+    padding-left: 10px;
+    padding-top: 10px;
+    
+    
+}
+.cart-container-box h6{
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    margin-left: 10px;
+    font-size: 12px;
+    
+    
+}
+.tags{
+    display: flex;
+    padding-left: 10px;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-top: 5px;
+}
+.tags p{
+    font-size: 10px;
+    
+}
+.details{
+    display: flex;
+    /* justify-content: space-evenly; */
+    /* background-color: brown; */
+    height: 650px;
+}
+.details h3{
+    font-size: 40px;
+    padding-top: 100px;
+    padding-left: 100px;
+
+}
+.details p{
+    padding-left: 100px;
+
+}
+.details h2{
+    font-size: 30px;
+    margin-top: 25px;
+    padding-left: 100px;
+}
+
+.details ul{
+    margin-top: 20px;
+    padding-left: 110px;
+    /* margin-bottom: 50px; */
+    /* margin-bottom: 50px; */
+}
+.points{
+    display: flex;
+    /* gap: 0.1px; */}
+
+.points ul{
+    margin-right: 10px;
+}
+
+
+
+.detail-btn{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    color: white;
+    border: none;
+    border-radius: 3.5px;
+    margin-left: 100px;
+    margin-top: 30px;
+    padding: 7px;
+}
+.details-img{
+    margin-top: 130px;
+    margin-left: 300px;
+}
+
+.footer-details{
+    background: linear-gradient(to bottom, rgb(255, 18, 149), rgb(170, 92, 243));
+    height: 500px;
+
+}
+.footer-details-text h2{
+    font-weight: 400;
+    font-size: 35px;
+    text-align: center;
+    padding-top: 30px;
+    color: white;
+
+}
+.footer-details-text p{
+    text-align: center;
+    /* padding-top: 10px; */
+    color: white;
+
+}
+.footer-details-container{
+    display: flex;
+    justify-content: space-evenly;
+    height: 250px;
+    /* background-color: blue; */
+}
+.footer-details-box{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    width: 320px;
+    height: 200px;
+    margin-top: 50px;
+    border-radius: 7px;
+
+}
+.footer-details-box img{
+   height: 80px;
+    
+}
+.footer-details-box h5{
+    margin-top: 25px;
+    
+}
+.footer-details-box-details{
+    margin-top: 60px;
+}
+.footer-details-box p{
+    font-weight: lighter;
+}
+
